@@ -1,0 +1,40 @@
+{
+  "predictions": [
+    {
+      "row": 0,
+      "col": 0,
+      "label": "water",
+      "margin": 0.397804
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "label": "open",
+      "margin": 0.187083
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "label": "high",
+      "margin": 0.148339
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "label": "medium",
+      "margin": 0.134879
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "label": "medium",
+      "margin": 0.138038
+    }
+  ],
+  "area_ha": {
+    "water": 0.09,
+    "open": 0.09,
+    "high": 0.09,
+    "medium": 0.18
+  }
+}
